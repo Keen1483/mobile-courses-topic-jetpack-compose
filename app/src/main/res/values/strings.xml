@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">Course Topic</string>
+
+    <string name="architecture">Architecture</string>
+    <string name="automotive">Automotive</string>
+    <string name="biology">Biology</string>
+    <string name="business">Business</string>
+    <string name="crafts">Crafts</string>
+    <string name="culinary">Culinary</string>
+    <string name="design">Design</string>
+    <string name="drawing">Drawing</string>
+    <string name="ecology">Ecology</string>
+    <string name="engineering">Engineering</string>
+    <string name="fashion">Fashion</string>
+    <string name="film">Film</string>
+    <string name="finance">Finance</string>
+    <string name="gaming">Gaming</string>
+    <string name="geology">Geology</string>
+    <string name="history">History</string>
+    <string name="journalism">Journalism</string>
+    <string name="law">Law</string>
+    <string name="lifestyle">Lifestyle</string>
+    <string name="music">Music</string>
+    <string name="painting">Painting</string>
+    <string name="photography">Photography</string>
+    <string name="physics">Physics</string>
+    <string name="tech">Tech</string>
+
+    <string name="architecture_topics">58</string>
+    <string name="automotive_topics">30</string>
+    <string name="biology_topics">90</string>
+    <string name="business_topics">78</string>
+    <string name="crafts_topics">121</string>
+    <string name="culinary_topics">118</string>
+    <string name="design_topics">423</string>
+    <string name="drawing_topics">326</string>
+    <string name="ecology_topics">28</string>
+    <string name="engineering_topics">67</string>
+    <string name="fashion_topics">92</string>
+    <string name="film_topics">165</string>
+    <string name="finance_topics">100</string>
+    <string name="gaming_topics">37</string>
+    <string name="geology_topics">Geology</string>
+    <string name="history_topics">189</string>
+    <string name="journalism_topics">96</string>
+    <string name="law_topics">58</string>
+    <string name="lifestyle_topics">305</string>
+    <string name="music_topics">212</string>
+    <string name="painting_topics">172</string>
+    <string name="photography_topics">321</string>
+    <string name="physics_topics">1</string>
+    <string name="tech_topics">1</string>
+</resources>
