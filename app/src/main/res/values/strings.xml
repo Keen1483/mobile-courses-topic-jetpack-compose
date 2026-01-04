@@ -48,6 +48,6 @@
     <string name="music_topics">212</string>
     <string name="painting_topics">172</string>
     <string name="photography_topics">321</string>
-    <string name="physics_topics">1</string>
-    <string name="tech_topics">1</string>
+    <string name="physics_topics">17</string>
+    <string name="tech_topics">29</string>
 </resources>
